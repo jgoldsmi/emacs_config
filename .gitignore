@@ -40,8 +40,9 @@ eln-cache/
 
 # tree-sitter grammars installed by treesit
 tree-sitter/
-
 agent/
+
+# My stuff (for merging)
 .org-id-locations
 forge-database.sqlite
 org-roam.db
